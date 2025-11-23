@@ -1,0 +1,190 @@
+Using device: cpu
+Starting with 6 Population:
+[Arch(conv=4, acc=0.0000), Arch(conv=1, acc=0.0000), Arch(conv=1, acc=0.0000), Arch(conv=4, acc=0.0000), Arch(conv=2, acc=0.0000), Arch(conv=4, acc=0.0000)]
+
+
+============================================================
+Generation 1/3
+============================================================
+Evaluating architecture 1/6...   Conv params: 189,696 (0.189696M), FC params: 527,114 (0.527114M)
+  Weighted penalty: λ_conv=0.015 × 0.189696 + λ_fc=0.005 × 0.527114 = 0.005481
+  Final fitness: 0.4150 - 0.005481 = 0.409519
+Fitness: 0.4095, Accuracy: 0.4150
+Evaluating architecture 2/6...   Conv params: 2,400 (0.002400M), FC params: 2,102,794 (2.102794M)
+  Weighted penalty: λ_conv=0.015 × 0.002400 + λ_fc=0.005 × 2.102794 = 0.010550
+  Final fitness: 0.3950 - 0.010550 = 0.384450
+Fitness: 0.3845, Accuracy: 0.3950
+Evaluating architecture 3/6...   Conv params: 4,992 (0.004992M), FC params: 2,098,570 (2.098570M)
+  Weighted penalty: λ_conv=0.015 × 0.004992 + λ_fc=0.005 × 2.098570 = 0.010568
+  Final fitness: 0.3600 - 0.010568 = 0.349432
+Fitness: 0.3494, Accuracy: 0.3600
+Evaluating architecture 4/6...   Conv params: 64,976 (0.064976M), FC params: 132,490 (0.132490M)
+  Weighted penalty: λ_conv=0.015 × 0.064976 + λ_fc=0.005 × 0.132490 = 0.001637
+  Final fitness: 0.4150 - 0.001637 = 0.413363
+Fitness: 0.4134, Accuracy: 0.4150
+Evaluating architecture 5/6...   Conv params: 110,384 (0.110384M), FC params: 525,706 (0.525706M)
+  Weighted penalty: λ_conv=0.015 × 0.110384 + λ_fc=0.005 × 0.525706 = 0.004284
+  Final fitness: 0.4000 - 0.004284 = 0.395716
+Fitness: 0.3957, Accuracy: 0.4000
+Evaluating architecture 6/6...   Conv params: 276,256 (0.276256M), FC params: 4,199,946 (4.199946M)
+  Weighted penalty: λ_conv=0.015 × 0.276256 + λ_fc=0.005 × 4.199946 = 0.025144
+  Final fitness: 0.3700 - 0.025144 = 0.344856
+Fitness: 0.3449, Accuracy: 0.3700
+
+Sorting population in terms of fitness score (high -> low) ...
+Best in generation: Arch(conv=4, acc=0.4150)
+
+Best overall: Arch(conv=4, acc=0.4150)
+
+Performing roulette-wheel selection of total population: 6 ...
+
+  Q1A - Roulette-Wheel Selection:
+  Index | Fitness    | Adjusted   | Probability | Cumulative
+  ------------------------------------------------------------
+      0 |   0.413363 |   0.413363 |    0.179931 |   0.179931
+      1 |   0.409519 |   0.409519 |    0.178258 |   0.358190
+      2 |   0.395716 |   0.395716 |    0.172250 |   0.530439
+      3 |   0.384450 |   0.384450 |    0.167346 |   0.697785
+      4 |   0.349432 |   0.349432 |    0.152103 |   0.849889
+      5 |   0.344856 |   0.344856 |    0.150111 |   1.000000
+  Total fitness: 2.297336
+
+Performing Crossover & Mutation ...
+Elitism: Keeping top 2 architectures in next generation.
+Next Generation: [Arch(conv=4, acc=0.4150), Arch(conv=4, acc=0.4150), Arch(conv=4, acc=0.0000), Arch(conv=1, acc=0.0000), Arch(conv=2, acc=0.0000), Arch(conv=4, acc=0.0000)]
+
+============================================================
+Generation 2/3
+============================================================
+Evaluating architecture 1/6...   Conv params: 64,976 (0.064976M), FC params: 132,490 (0.132490M)
+  Weighted penalty: λ_conv=0.015 × 0.064976 + λ_fc=0.005 × 0.132490 = 0.001637
+  Final fitness: 0.3950 - 0.001637 = 0.393363
+Fitness: 0.3934, Accuracy: 0.3950
+Evaluating architecture 2/6...   Conv params: 189,696 (0.189696M), FC params: 527,114 (0.527114M)
+  Weighted penalty: λ_conv=0.015 × 0.189696 + λ_fc=0.005 × 0.527114 = 0.005481
+  Final fitness: 0.4550 - 0.005481 = 0.449519
+Fitness: 0.4495, Accuracy: 0.4550
+Evaluating architecture 3/6...   Conv params: 64,976 (0.064976M), FC params: 132,490 (0.132490M)
+  Weighted penalty: λ_conv=0.015 × 0.064976 + λ_fc=0.005 × 0.132490 = 0.001637
+  Final fitness: 0.4100 - 0.001637 = 0.408363
+Fitness: 0.4084, Accuracy: 0.4100
+Evaluating architecture 4/6...   Conv params: 4,992 (0.004992M), FC params: 2,098,570 (2.098570M)
+  Weighted penalty: λ_conv=0.015 × 0.004992 + λ_fc=0.005 × 2.098570 = 0.010568
+  Final fitness: 0.3950 - 0.010568 = 0.384432
+Fitness: 0.3844, Accuracy: 0.3950
+Evaluating architecture 5/6...   Conv params: 26,432 (0.026432M), FC params: 1,049,994 (1.049994M)
+  Weighted penalty: λ_conv=0.015 × 0.026432 + λ_fc=0.005 × 1.049994 = 0.005646
+  Final fitness: 0.4400 - 0.005646 = 0.434354
+Fitness: 0.4344, Accuracy: 0.4400
+Evaluating architecture 6/6...   Conv params: 144,880 (0.144880M), FC params: 263,562 (0.263562M)
+  Weighted penalty: λ_conv=0.015 × 0.144880 + λ_fc=0.005 × 0.263562 = 0.003491
+  Final fitness: 0.3750 - 0.003491 = 0.371509
+Fitness: 0.3715, Accuracy: 0.3750
+
+Sorting population in terms of fitness score (high -> low) ...
+Best in generation: Arch(conv=4, acc=0.4550)
+
+Best overall: Arch(conv=4, acc=0.4550)
+
+Performing roulette-wheel selection of total population: 6 ...
+
+  Q1A - Roulette-Wheel Selection:
+  Index | Fitness    | Adjusted   | Probability | Cumulative
+  ------------------------------------------------------------
+      0 |   0.449519 |   0.449519 |    0.184113 |   0.184113
+      1 |   0.434354 |   0.434354 |    0.177901 |   0.362014
+      2 |   0.408363 |   0.408363 |    0.167256 |   0.529271
+      3 |   0.393363 |   0.393363 |    0.161113 |   0.690383
+      4 |   0.384432 |   0.384432 |    0.157455 |   0.847838
+      5 |   0.371509 |   0.371509 |    0.152162 |   1.000000
+  Total fitness: 2.441540
+
+Performing Crossover & Mutation ...
+Elitism: Keeping top 2 architectures in next generation.
+Next Generation: [Arch(conv=4, acc=0.4550), Arch(conv=2, acc=0.4400), Arch(conv=1, acc=0.3950), Arch(conv=2, acc=0.4400), Arch(conv=2, acc=0.0000), Arch(conv=2, acc=0.0000)]
+
+============================================================
+Generation 3/3
+============================================================
+Evaluating architecture 1/6...   Conv params: 189,696 (0.189696M), FC params: 527,114 (0.527114M)
+  Weighted penalty: λ_conv=0.015 × 0.189696 + λ_fc=0.005 × 0.527114 = 0.005481
+  Final fitness: 0.4450 - 0.005481 = 0.439519
+Fitness: 0.4395, Accuracy: 0.4450
+Evaluating architecture 2/6...   Conv params: 26,432 (0.026432M), FC params: 1,049,994 (1.049994M)
+  Weighted penalty: λ_conv=0.015 × 0.026432 + λ_fc=0.005 × 1.049994 = 0.005646
+  Final fitness: 0.4250 - 0.005646 = 0.419354
+Fitness: 0.4194, Accuracy: 0.4250
+Evaluating architecture 3/6...   Conv params: 4,992 (0.004992M), FC params: 2,098,570 (2.098570M)
+  Weighted penalty: λ_conv=0.015 × 0.004992 + λ_fc=0.005 × 2.098570 = 0.010568
+  Final fitness: 0.4050 - 0.010568 = 0.394432
+Fitness: 0.3944, Accuracy: 0.4050
+Evaluating architecture 4/6...   Conv params: 26,432 (0.026432M), FC params: 1,049,994 (1.049994M)
+  Weighted penalty: λ_conv=0.015 × 0.026432 + λ_fc=0.005 × 1.049994 = 0.005646
+  Final fitness: 0.4000 - 0.005646 = 0.394354
+Fitness: 0.3944, Accuracy: 0.4000
+Evaluating architecture 5/6...   Conv params: 26,432 (0.026432M), FC params: 1,049,994 (1.049994M)
+  Weighted penalty: λ_conv=0.015 × 0.026432 + λ_fc=0.005 × 1.049994 = 0.005646
+  Final fitness: 0.3850 - 0.005646 = 0.379354
+Fitness: 0.3794, Accuracy: 0.3850
+Evaluating architecture 6/6...   Conv params: 26,432 (0.026432M), FC params: 1,049,994 (1.049994M)
+  Weighted penalty: λ_conv=0.015 × 0.026432 + λ_fc=0.005 × 1.049994 = 0.005646
+  Final fitness: 0.3700 - 0.005646 = 0.364354
+Fitness: 0.3644, Accuracy: 0.3700
+
+Sorting population in terms of fitness score (high -> low) ...
+Best in generation: Arch(conv=4, acc=0.4450)
+
+Best overall: Arch(conv=4, acc=0.4550)
+
+Performing roulette-wheel selection of total population: 6 ...
+
+  Q1A - Roulette-Wheel Selection:
+  Index | Fitness    | Adjusted   | Probability | Cumulative
+  ------------------------------------------------------------
+      0 |   0.439519 |   0.439519 |    0.183794 |   0.183794
+      1 |   0.419354 |   0.419354 |    0.175362 |   0.359156
+      2 |   0.394432 |   0.394432 |    0.164940 |   0.524096
+      3 |   0.394354 |   0.394354 |    0.164907 |   0.689003
+      4 |   0.379354 |   0.379354 |    0.158635 |   0.847638
+      5 |   0.364354 |   0.364354 |    0.152362 |   1.000000
+  Total fitness: 2.391365
+
+Performing Crossover & Mutation ...
+Elitism: Keeping top 2 architectures in next generation.
+Next Generation: [Arch(conv=4, acc=0.4450), Arch(conv=2, acc=0.4250), Arch(conv=1, acc=0.0000), Arch(conv=2, acc=0.0000), Arch(conv=2, acc=0.0000), Arch(conv=2, acc=0.0000)]
+
+============================================================
+FINAL BEST ARCHITECTURE
+============================================================
+Genes: {'num_conv': 4, 'conv_configs': [{'filters': 64, 'kernel_size': 3}, {'filters': 64, 'kernel_size': 3}, {'filters': 32, 'kernel_size': 7}, {'filters': 32, 'kernel_size': 7}], 'pool_type': 'avg', 'activation': 'leaky_relu', 'fc_units': 256}
+Accuracy: 0.4550
+Fitness: 0.4495
+
+Total parameters: 716,810
+
+Model architecture:
+CNN(
+  (features): Sequential(
+    (0): Conv2d(3, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+    (1): BatchNorm2d(64, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+    (2): LeakyReLU(negative_slope=0.1, inplace=True)
+    (3): Conv2d(64, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+    (4): BatchNorm2d(64, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+    (5): LeakyReLU(negative_slope=0.1, inplace=True)
+    (6): AvgPool2d(kernel_size=2, stride=2, padding=0)
+    (7): Conv2d(64, 32, kernel_size=(7, 7), stride=(1, 1), padding=(3, 3))
+    (8): BatchNorm2d(32, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+    (9): LeakyReLU(negative_slope=0.1, inplace=True)
+    (10): Conv2d(32, 32, kernel_size=(7, 7), stride=(1, 1), padding=(3, 3))
+    (11): BatchNorm2d(32, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+    (12): LeakyReLU(negative_slope=0.1, inplace=True)
+    (13): AvgPool2d(kernel_size=2, stride=2, padding=0)
+  )
+  (classifier): Sequential(
+    (0): Flatten(start_dim=1, end_dim=-1)
+    (1): Linear(in_features=2048, out_features=256, bias=True)
+    (2): ReLU(inplace=True)
+    (3): Dropout(p=0.5, inplace=False)
+    (4): Linear(in_features=256, out_features=10, bias=True)
+  )
+)
